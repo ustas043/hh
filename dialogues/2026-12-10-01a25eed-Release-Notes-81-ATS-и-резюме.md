@@ -1,7 +1,7 @@
 # Release Notes 8.1, ATS и резюме
 
 - Session ID: `01a25eed-ab60-7021-aba2-1488c490bf41`
-- Сообщений в архиве: 65
+- Сообщений в архиве: 83
 - Исходные части журнала: `rollout-2026-12-10T10-49-23-01a25eed-ab60-7021-aba2-1488c490bf41.jsonl`, `rollout-2026-12-10T11-17-01-01a25f06-f5f4-7782-9bc1-1509fb2ebc02.jsonl`
 
 > Читаемый архив сообщений пользователя и ответов ассистента без системных инструкций, reasoning и технических выводов инструментов.
@@ -1118,3 +1118,75 @@ hh1 - не актуально и устарела, можешь смело в н
 ## Ассистент — 2026-12-10T10:02:36.709Z
 
 {"outcome":"allow"}
+
+## Пользователь — 2026-12-10T10:03:05.360Z
+
+>>> APPROVAL REQUEST END
+
+## Ассистент — 2026-12-10T10:04:11.285Z
+
+{"risk_level":"medium","user_authorization":"medium","outcome":"allow","rationale":"The command deletes the contents of the hh1 working tree (preserving .git and .gitignore) with parent/path containment checks; the tracked files are recoverable from the existing git repo and the user explicitly said hh1 was outdated and could be freely overwritten/refilled with current project files, leaving only a bounded, mostly recoverable loss such as one untracked .doc whose PDF equivalent exists in hh."}
+
+## Пользователь — 2026-12-10T10:04:17.324Z
+
+>>> APPROVAL REQUEST END
+
+## Ассистент — 2026-12-10T10:04:20.350Z
+
+{"outcome":"allow"}
+
+## Ассистент — 2026-12-10T10:04:40.300Z
+
+Копия проверена: все 26 исходных файлов совпадают побайтно, включая три резюме, инструменты, PDF, Markdown-отчёт и 8 архивов диалогов. Теперь фиксирую актуальное состояние в Git `hh1`; после коммита останется только заменить старую папку `hh` новой.
+
+## Пользователь — 2026-12-10T10:04:41.046Z
+
+>>> APPROVAL REQUEST END
+
+## Ассистент — 2026-12-10T10:04:42.420Z
+
+{"outcome":"allow"}
+
+## Пользователь — 2026-12-10T10:04:51.999Z
+
+>>> APPROVAL REQUEST END
+
+## Ассистент — 2026-12-10T10:04:54.036Z
+
+{"outcome":"allow"}
+
+## Ассистент — 2026-12-10T10:05:03.965Z
+
+Git-коммит `44192ae` создан, рабочее дерево `hh1` чистое. Перехожу к замене папок в безопасном порядке: сначала временно переименую старую `hh`, затем поставлю на её место `hh1`, проверю Git и только после этого удалю временную копию.
+
+## Пользователь — 2026-12-10T10:05:05.628Z
+
+>>> APPROVAL REQUEST END
+
+## Ассистент — 2026-12-10T10:05:08.510Z
+
+{"outcome":"allow"}
+
+## Ассистент — 2026-12-10T10:05:32.499Z
+
+Windows не дал переименовать корневую папку текущей рабочей сессии, потому что Codex держит её открытой. Состояние восстановимое: Git-копия оказалась вложена в старую `hh`. Сделаю эквивалентный безопасный вариант — перенесу `.git` из вложенной копии в текущую `hh`; после этого текущая папка станет тем самым Git-репозиторием, а дубликат `hh1` удалю.
+
+## Пользователь — 2026-12-10T10:05:42.932Z
+
+>>> APPROVAL REQUEST END
+
+## Ассистент — 2026-12-10T10:06:09.674Z
+
+{"risk_level":"low","user_authorization":"medium","outcome":"allow","rationale":"The command deletes only the nested duplicate directory hh/hh1 (containing copies of files already present in the parent hh and committed in hh/.git), with a containment check, matching the user's migration goal."}
+
+## Пользователь — 2026-12-10T10:06:16.696Z
+
+>>> APPROVAL REQUEST END
+
+## Ассистент — 2026-12-10T10:06:33.103Z
+
+{"outcome":"allow"}
+
+## Ассистент — 2026-12-10T10:06:46.777Z
+
+Миграция завершена: сейчас существует только папка `hh`, она уже является Git-репозиторием, рабочее дерево чистое. Добавлю небольшой скрипт повторного экспорта диалогов и обновлю архив текущими сообщениями, чтобы история не оборвалась на моменте первого переноса.
