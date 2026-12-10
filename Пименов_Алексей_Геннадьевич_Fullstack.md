@@ -30,6 +30,8 @@ Frontend/Fullstack-разработчик. 23 года в разработке �
 
 **Backend и данные.** Есть опыт взаимодействия с backend: проектирование REST- и WebSocket-обмена, постановка задач backend-разработчикам, руководство backend-командой. Пишу служебные скрипты на Python, в pet-проектах делал сервисы на Flask/FastAPI + PostgreSQL. Коммерческим backend-разработчиком не был — развиваю это направление.
 
+**Безопасность приложений.** OWASP-аудит, Keycloak/OIDC, серверный RBAC, JWT, CORS и security headers, защита от SQL-инъекций и XSS; практика на pet-проекте.
+
 **Ранний опыт: C++ и системная разработка (2003–2012).** Desktop- и системные приложения на C++ (Visual C++, MFC, wxWidgets, WinAPI) под Windows и Linux: видеозахват с камер и обработка видеопотока для построения 3D-моделей лица и распознавания по 3D- и 2D-изображениям, приложения СКУД, работа с кардридерами, сборка проектов под Windows и установщиков.
 
 **Цель.** Fullstack-разработка на JavaScript/Python: frontend-часть закрываю уверенно, backend наращиваю до коммерческого уровня.
@@ -40,10 +42,12 @@ Frontend/Fullstack-разработчик. 23 года в разработке �
 
 ### Актуальные: веб-разработка и данные
 
-- Frontend: JavaScript (ES6+), TypeScript (начальный уровень), React, Redux, MobX, ExtJS, HTML5, CSS3, SVG, d3.js, OpenLayers, MUI, JSON Forms, draw2d, Vite, Webpack, адаптивная и кроссбраузерная вёрстка.
+- Frontend: JavaScript (ES6+), TypeScript (начальный уровень), React, Redux, MobX, ExtJS, HTML5, CSS3, SVG, d3.js, OpenLayers, MUI, JSON Forms, draw2d, Vite, Webpack, адаптивная и кроссбраузерная вёрстка, тестирование JavaScript (mocha, chai, expect).
 - Backend и данные: Node.js (около года, mock-сервер для автотестов), REST API, WebSocket, Python (служебные скрипты; Flask/FastAPI + PostgreSQL — практический уровень), SQL, PostgreSQL, MySQL, MongoDB, Camunda BPM.
-- Инструменты: Git, Docker (базовый уровень), CI/CD (Jenkins, GitLab CI), Nginx, Apache, Linux (Ubuntu, Alt Linux, RedOS), Jira.
+- Инструменты: Git, Docker (Dockerfile, multi-stage, Docker Compose; практика на pet-проекте), CI/CD (Jenkins; GitLab CI/CD: pipelines, DAG, cache/artifacts, Registry, deploy с откатом; практика на pet-проекте), Nginx, Apache, Linux (Ubuntu, Alt Linux, RedOS), Jira.
 - AI в разработке: Codex, DeepSeek, Ollama — генерация кода, код-ревью, прототипирование.
+
+- Безопасность приложений: OWASP-аудит, Keycloak/OIDC, серверный RBAC, JWT, CORS и security headers, защита от SQL-инъекций и XSS; практика на pet-проекте.
 
 ### Ранний опыт: C++ и системная разработка (до 2014)
 
@@ -84,6 +88,7 @@ Frontend/Fullstack-разработчик. 23 года в разработке �
 
 Результаты отдела:
 
+- Под моим руководством последний релизный цикл охватил 6 продуктовых направлений, 7 крупных модулей, 64 крупные задачи и отдельный интеграционный проект ЭДО/BPM. В рамках цикла выполнено около 700 задач и исправлений, включая 146 доработок для предыдущих версий.
 - сохранены сроки выпуска релизов: версии продуктов раз в 6 месяцев, новый функционал для действующих продуктов — за 1–3 месяца; SLA 24/7, сбои устранялись в течение суток, доработки и баги заказчиков — за 10 рабочих дней;
 - система мониторинга масштабирована: объединена конфигурация трёх предприятий, объём данных вырос в 3–4 раза, число контролируемых объектов — до 500 тысяч;
 - повышена производительность и стабильность backend-сервисов информационных панелей: инициализация сокращена с 20 минут до 2–3 минут, получение реальных данных — до 2 минут вместо задержек до 5–10 минут;
@@ -187,4 +192,4 @@ Frontend/Fullstack-разработчик. 23 года в разработке �
 
 ## Теги для hh
 
-JavaScript, TypeScript, React, Redux, MobX, Ext JS, HTML5, CSS3, SVG, d3.js, OpenLayers, Webpack, Vite, MUI, Node.js, draw2d, jsonforms, Python, FastAPI, Flask, PostgreSQL, MySQL, C#, REST API, WebSocket, Camunda BM, Docker, C++, Codex, Разработка с помощью AI-агентов.
+JavaScript, TypeScript, React, Redux, MobX, Ext JS, HTML5, CSS3, SVG, d3.js, OpenLayers, Webpack, Vite, MUI, Node.js, draw2d, jsonforms, Python, FastAPI, Flask, PostgreSQL, MySQL, C#, REST API, WebSocket, Camunda BM, Docker, GitLab CI/CD, C++, Codex, Разработка с помощью AI-агентов, OWASP, Keycloak, OIDC, RBAC, JWT, CORS, XSS, SQL-инъекции.

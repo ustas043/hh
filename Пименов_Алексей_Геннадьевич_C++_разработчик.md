@@ -43,7 +43,7 @@ PostgreSQL, PostGIS, MySQL, MS Access, Paradox 7 (BDE)
 
 ### Инструменты и DevOps
 
-Git, SVN, TortoiseSVN, Docker, Jenkins, Visual Studio, VS Code, CodeBlocks, Eclipse, Doxygen, Win HTML Help, Visual Build Professional, VMWare Workstation
+Git, SVN, TortoiseSVN, Docker (Dockerfile, multi-stage, Docker Compose; практика на pet-проекте), Jenkins, Visual Studio, VS Code, CodeBlocks, Eclipse, Doxygen, Win HTML Help, Visual Build Professional, VMWare Workstation
 
 ### Администрирование
 
@@ -68,6 +68,10 @@ Node.js, Camunda BPM, CEF (Chromium Embedded Framework), REST API, ZeroMQ, се�
 ### AI в разработке
 
 Codex, DeepSeek, Ollama — применение AI-ассистентов для генерации кода, код-ревью, прототипирование. Начальный этап, без агентских циклов и глубокой настройки.
+
+### Безопасность приложений
+
+Безопасность приложений: OWASP-аудит, Keycloak/OIDC, серверный RBAC, JWT, CORS и security headers, защита от SQL-инъекций и XSS; практика на pet-проекте.
 
 ### Управление и процессы
 
@@ -103,6 +107,8 @@ Scrum / Agile, планирование спринтов, постановка �
 Количество разработчиков в подразделении — до 19 человек.
 
 **Достижения:**
+
+- Под моим руководством последний релизный цикл охватил 6 продуктовых направлений, 7 крупных модулей, 64 крупные задачи и отдельный интеграционный проект ЭДО/BPM. В рамках цикла выполнено около 700 задач и исправлений, включая 146 доработок для предыдущих версий.
 
 Создание приложений для цифровизации производств:
 - мониторинг производственных процессов
@@ -303,7 +309,7 @@ Scrum / Agile, планирование спринтов, постановка �
 
 ### Навыки
 
-JavaScript, MySQL, Git, Python, SQL, wxWidgets, STL, Boost, CEF, MS Visual C++, PostgreSQL, Unit Testing, Node.js, ZeroMQ, Алгоритмы и структуры данных, C/C++, gtest, Docker, WinAPI, Win Crypto API, OpenSSL, MFC, C#, Qt, Win Socket, libcurl, Camunda BPM, nginx/Apache
+JavaScript, MySQL, Git, Python, SQL, wxWidgets, STL, Boost, CEF, MS Visual C++, PostgreSQL, Unit Testing, Node.js, ZeroMQ, Алгоритмы и структуры данных, C/C++, gtest, Docker, Docker Compose, WinAPI, Win Crypto API, OpenSSL, MFC, C#, Win Socket, libcurl, Camunda BPM, nginx/Apache, OWASP, Keycloak, OIDC, RBAC, JWT, CORS, XSS, SQL-инъекции
 
 ---
 

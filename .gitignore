@@ -3,7 +3,7 @@
 .env.*
 !.env.example
 
-# Python / backend
+# Python
 .venv/
 venv/
 __pycache__/
@@ -14,3 +14,8 @@ __pycache__/
 .ruff_cache/
 .coverage
 htmlcov/
+
+# Local temporary files
+tmp/
+~$*
+
