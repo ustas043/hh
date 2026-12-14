@@ -19,3 +19,8 @@ htmlcov/
 tmp/
 ~$*
 
+# Binary resume exports
+*.doc
+*.pdf
+output/
+

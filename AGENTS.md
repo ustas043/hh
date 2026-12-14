@@ -299,16 +299,24 @@ _Добавлено по просьбе пользователя 2026-09-30._
   _Добавлено по просьбе пользователя 2026-10-22._
 - Docker постоянно использует как пользователь для установки приложений
   компании. Как разработчик имеет практический опыт в pet-проекте: понимает
-  слои, кэш, multi-stage, non-root и базовую безопасность контейнеров; собирал
-  образы, запускал Compose-стек с PostgreSQL, healthcheck, сетями и томами.
-  Есть практика сравнения тегов и digest, уменьшения образа с `447 MB`
-  до `86,1 MB`. Коммерческого production-опыта эксплуатации Docker нет.
-  Также CI/CD на Jenkins и GitLab, Linux (Ubuntu, Alt Linux, RedOS).
-  GitLab CI/CD — практический опыт на `../etrack-cx`: pipelines, rules/workflow,
-  DAG, cache/artifacts, matrix, Registry с digest, deploy/healthcheck/rollback,
-  protected/masked variables, scopes `CI_JOB_TOKEN` и pinning.
+  слои, кэш, multi-stage, non-root и базовую безопасность контейнеров; с
+  помощью AI-агентов подготовил и проверил Dockerfiles и Compose-стек с
+  PostgreSQL, healthcheck, сетями и томами. Есть практика сравнения тегов и
+  digest, уменьшения образа с `447 MB` до `86,1 MB`. Коммерческого
+  production-опыта эксплуатации Docker нет.
+- Jenkins: настраивал сборки C++-проектов в 2011–2012 годах; опыт устарел,
+  современные пайплайны в нём не настраивал.
+- GitLab CI/CD — практический опыт на учебном pet-проекте `../etrack-cx`:
+  pipelines, rules/workflow, DAG, cache/artifacts, matrix, Registry с digest,
+  ручной deploy/healthcheck, protected/masked variables, scopes
+  `CI_JOB_TOKEN` и pinning. Автоматический откат к предыдущей версии не
+  настраивал. Коммерческого production-опыта эксплуатации GitLab CI/CD нет.
+- Linux: Ubuntu, Alt Linux, RedOS. Kubernetes и OpenShift не использовал.
+  Автоскейлинг и полноценная наблюдаемость не входили в личную зону
+  ответственности.
   _Уточнено по результатам зачёта 19.11.2026._
   _Уточнено по просьбе пользователя 2026-10-26._
+  _Уточнено по просьбе пользователя 2026-12-10._
 
 ### Delphi и Pascal
 
@@ -326,6 +334,8 @@ _Добавлено по просьбе пользователя 2026-09-30._
   _Добавлено по просьбе пользователя 2026-11-23._
 - WinAPI, MFC, wxWidgets, STL, Boost, многопоточность, сетевое
   взаимодействие, WebSocket, оптимизация производительности.
+- Писал unit-тесты на C++, в том числе с использованием GoogleTest (gtest).
+  _Добавлено по просьбе пользователя 2026-12-11._
 - OpenSSL: практический опыт применения симметричного и асимметричного
   шифрования, а также цифровых подписей. Криптографические алгоритмы
   не разрабатывал; знания и опыт относятся к базовому применению готовых
@@ -342,7 +352,7 @@ _Добавлено по просьбе пользователя 2026-09-30._
 - Python backend-сервисов — коммерческого опыта нет. При этом есть
   коммерческий опыт написания служебных скриптов на Python.
 - Нет коммерческого опыта: Qt, Angular, Vue, Next.js, GraphQL, Redis,
-  Kafka/RabbitMQ, Kubernetes, SQLAlchemy, Alembic, gRPC, Protobuf,
+  Kafka/RabbitMQ, Kubernetes, OpenShift, SQLAlchemy, Alembic, gRPC, Protobuf,
   DPDK, ffmpeg, boost::asio, RTOS/embedded, SCSS/Sass, MS SQL,
   Tailwind CSS, Grafana, OpenClaw (платформы оркестрации агентов),
   подходы AI-PDLC и SDD, Formik, React Hook Form, Zod, Yup,
@@ -447,25 +457,32 @@ _Добавлено по просьбе пользователя 2026-09-30._
 
 ### CI/CD, Docker, Linux, скрипты
 
-- Jenkins: сборки с запуском по триггеру, расписанию и webhook; checkout,
-  установка зависимостей, сборка библиотек и проекта, линтеры, автотесты,
-  сохранение артефактов. Автоматический деплой не делал.
+- Jenkins: в 2011–2012 годах настраивал сборки C++-проектов с запуском по
+  триггеру, расписанию и webhook; checkout, установка зависимостей, сборка
+  библиотек и проекта, линтеры, автотесты, сохранение артефактов.
+  Автоматический деплой не делал; опыт устарел, современные Jenkins
+  pipelines не настраивал.
 - GitLab CI/CD — практический опыт на pet-проекте: стадии и DAG, `workflow`/`rules`,
   artifacts и cache, `parallel:matrix`, сборка и публикация Docker-образа в Registry,
-  фиксация digest, deploy с healthcheck и rollback, аудит protected/masked variables,
-  scopes `CI_JOB_TOKEN`, protected branches и pinning. Коммерческого production-опыта
+  фиксация digest, ручной deploy с healthcheck, аудит protected/masked variables,
+  scopes `CI_JOB_TOKEN`, protected branches и pinning. Автоматический откат
+  к предыдущей версии не настраивал. Коммерческого production-опыта
   эксплуатации GitLab CI/CD нет.
   _Добавлено по результатам зачёта 19.11.2026._
+  _Уточнено по просьбе пользователя 2026-12-10._
 - GitHub Actions — опыта нет.
 - Docker постоянно используется как пользователь для установки приложений
-  компании. Как разработчик — практический опыт на `../etrack-cx`: multi-stage
-  Dockerfile, non-root, `.dockerignore`, BuildKit-секреты, разбор слоёв и
-  размеров, теги и digest. Docker Compose — стенды «приложение + база +
-  Keycloak + nginx» на одной машине, healthcheck, сети, named-тома и профили.
-  Коммерческого production-опыта эксплуатации нет. Kubernetes — опыта нет;
-  в ответе важно говорить, что Kubernetes оркеструет контейнеры, а не
-  виртуальные машины.
+  компании. Как разработчик — практический опыт на `../etrack-cx`: с помощью
+  AI-агентов подготовил и проверил multi-stage Dockerfile, non-root,
+  `.dockerignore`, BuildKit-секреты, разбор слоёв и размеров, теги и digest.
+  Docker Compose — стенды «приложение + база + Keycloak + nginx» на одной
+  машине, healthcheck, сети, named-тома, профили, read-only-контейнеры и
+  ограничение capabilities. Коммерческого production-опыта эксплуатации нет.
+  Kubernetes и OpenShift — личного опыта нет; в ответе важно говорить, что
+  Kubernetes оркеструет контейнеры, а не виртуальные машины. Автоскейлинг и
+  полноценная наблюдаемость не входили в личную зону ответственности.
   _Уточнено по просьбе пользователя 2026-10-26._
+  _Уточнено по просьбе пользователя 2026-12-10._
 - bash-скрипты:
   - полное развёртывание и восстановление стенда: `rpm --rebuilddb`,
     резервное копирование данных приложения и дамп базы через `mysqldump`,

@@ -23,19 +23,19 @@
 
 ## Обо мне
 
-C++-разработчик с 10 годами коммерческого опыта создания desktop- и системных приложений для Windows/Linux. Специализируюсь на системах контроля доступа, обработке видеоданных, сетевом взаимодействии, сервисах и прикладных утилитах. Основной стек: Visual C++, wxWidgets, STL, Boost. Готов быстро перейти на Qt. Рассматриваю вакансии по разработке desktop-приложений и прикладного программирования: сервисы, утилиты, обработка видеоданных, обработка сетевого трафика.
+C++ разработчик (C++14) с более чем 10-летним коммерческим опытом создания desktop- и системных приложений для Windows/Linux. Активно разрабатывал до 2014 года, затем 2–3 года поддерживал legacy-код. Специализируюсь на системах контроля доступа, обработке видеоданных, сетевом взаимодействии, сервисах и прикладных утилитах; работал с контроллерами доступа, сканерами отпечатков пальцев и smart-картами. Практически применял симметричное и асимметричное шифрование и цифровые подписи в C++, JavaScript и Python. Основной стек: C++14, Visual C++, wxWidgets, STL, Boost, GCC, CMake. Приложения разрабатывались преимущественно под Windows и портировались на Linux. Рассматриваю вакансии по разработке desktop-приложений и прикладного программирования, а также fullstack-роли с ответственностью за BFF-слой. После wxWidgets готов быстро перейти на Qt. Рассматриваю дальнейшее развитие в сторону Rust, Go, C# или Java; на Rust и Go коммерческого опыта нет, по C# и Java есть небольшой коммерческий опыт.
 
 ### Desktop и системное программирование
 
-wxWidgets, STL, Boost, MFC, WinAPI, Win Crypto API, GINA, libxml, XTP, OpenSSL, libcurl, mysql++, Win Socket, log4net, многопоточное программирование, кроссплатформенная разработка (Windows / Linux), интеграция видеозахвата с камер и обработка видеопотока, InstallShield, NSIS
+wxWidgets, STL, Boost, MFC, WinAPI, Win Crypto API, GINA, libxml, XTP, OpenSSL, libcurl, mysql++, Win Socket, log4net, многопоточное программирование, кроссплатформенная разработка (Windows / Linux), GCC, CMake, интеграция видеозахвата с камер и обработка видеопотока, контроллеры доступа, сканеры отпечатков пальцев, smart-карты, InstallShield, NSIS
 
 ### Языки программирования
 
-C++ (Visual C++), C#, Python, SQL, Delphi, C++ Builder, VBA, JavaScript, TypeScript, HTML
+C++14 (Visual C++), C#, Java, Python, SQL, Delphi, C++ Builder, VBA, JavaScript, TypeScript
 
 ### Инженерные навыки
 
-шаблоны проектирования, проектирование архитектуры, многопоточное программирование, реализация визуальных интерфейсов
+шаблоны проектирования, проектирование архитектуры, проектирование реляционных БД и моделей данных, многопоточное программирование, реализация визуальных интерфейсов
 
 ### Базы данных
 
@@ -43,39 +43,31 @@ PostgreSQL, PostGIS, MySQL, MS Access, Paradox 7 (BDE)
 
 ### Инструменты и DevOps
 
-Git, SVN, TortoiseSVN, Docker (Dockerfile, multi-stage, Docker Compose; практика на pet-проекте), Jenkins, Visual Studio, VS Code, CodeBlocks, Eclipse, Doxygen, Win HTML Help, Visual Build Professional, VMWare Workstation
-
-### Администрирование
-
-nginx, Apache, IIS, Jira, Trac, Buildbot, Redmine
+Git, SVN, TortoiseSVN, GCC, CMake, Docker (Dockerfile, multi-stage, Docker Compose; практика на pet-проекте), Jenkins, Visual Studio, VS Code, CodeBlocks, Eclipse, Doxygen, Win HTML Help, Visual Build Professional, VMWare Workstation
 
 ### ОС
 
 Windows, CentOS, RedOS, Ubuntu, Alt Linux
 
-### Frontend
+### Web, backend и интеграции
 
-React, Redux, MobX, ExtJS, jQuery, CSS3, KnockoutJS, d3.js, OpenLayers, RequireJS, npm, HTML5, SVG, webpack, Vite, Parcel, Chrome DevTools, mocha, MUI, Unit Testing
+React, Redux, MobX, ExtJS, JavaScript, TypeScript, HTML5, CSS3, SVG; Node.js, Python, Flask/FastAPI, REST API, WebSocket, Camunda BPM, ZeroMQ, CEF
 
-### Backend и интеграции
+### Администрирование
 
-Node.js, Camunda BPM, CEF (Chromium Embedded Framework), REST API, ZeroMQ, сервисы на Flask/FastAPI + MySQL/PostgreSQL
-
-### Архитектурные подходы
-
-микросервисы, монолит, event-driven
+nginx, Apache, IIS, Jira, Trac, Buildbot, Redmine
 
 ### AI в разработке
 
-Codex, DeepSeek, Ollama — применение AI-ассистентов для генерации кода, код-ревью, прототипирование. Начальный этап, без агентских циклов и глубокой настройки.
+В рамках развития корпоративного продукта применяю Codex, DeepSeek и Ollama для генерации кода, code review, анализа и проработки архитектурных решений, прототипирования и автоматизации. Формирую проектные правила и skills для AI-агентов, задаю критерии приёмки (acceptance criteria), ограничиваю объём задач и набор проверок. Внедряю разработку с помощью агентских циклов и SDD (spec-driven development) с human-in-the-loop; понимаю архитектуру MCP и tool use.
+
+### Архитектура и процессы
+
+Сбор и формализация требований, разработка архитектуры приложений; микросервисы, монолит, event-driven; Scrum/Agile, планирование, постановка задач, code review, техническое лидерство.
 
 ### Безопасность приложений
 
-Безопасность приложений: OWASP-аудит, Keycloak/OIDC, серверный RBAC, JWT, CORS и security headers, защита от SQL-инъекций и XSS; практика на pet-проекте.
-
-### Управление и процессы
-
-Scrum / Agile, планирование спринтов, постановка задач, code review, взаимодействие с заказчиками, техническое лидерство, наставничество
+Практически применял симметричное и асимметричное шифрование и цифровые подписи в C++, JavaScript и Python (Python — с AI-ассистентами); в C++ использовал OpenSSL. Криптографические алгоритмы не разрабатывал. OWASP-аудит, Keycloak/OIDC, серверный RBAC, JWT, CORS и security headers, защита от SQL-инъекций и XSS.
 
 ---
 
@@ -83,7 +75,7 @@ Scrum / Agile, планирование спринтов, постановка �
 
 ### "Динамические Системы", ООО — Руководитель подразделения разработки
 
-**Май 2024 — настоящее время · 2 года 5 месяцев**
+**Май 2024 — настоящее время · 2 года 8 месяцев**
 
 Москва, [dynasystems.ru](https://dynasystems.ru)
 
@@ -123,7 +115,7 @@ Scrum / Agile, планирование спринтов, постановка �
 
 ### "Динамические Системы", ООО — Руководитель группы UI
 
-**Декабрь 2020 — настоящее время · 5 лет 10 месяцев**
+**Декабрь 2020 — Май 2024 · 3 года 6 месяцев**
 
 Москва
 
@@ -144,7 +136,7 @@ Scrum / Agile, планирование спринтов, постановка �
 
 ### РКСС — Программные системы, ООО — Руководитель группы UI
 
-**Декабрь 2010 — Декабрь 2020 · 10 лет 1 месяц**
+**Август 2012 — Декабрь 2020 · 8 лет 5 месяцев**
 
 Москва
 
@@ -309,7 +301,7 @@ Scrum / Agile, планирование спринтов, постановка �
 
 ### Навыки
 
-JavaScript, MySQL, Git, Python, SQL, wxWidgets, STL, Boost, CEF, MS Visual C++, PostgreSQL, Unit Testing, Node.js, ZeroMQ, Алгоритмы и структуры данных, C/C++, gtest, Docker, Docker Compose, WinAPI, Win Crypto API, OpenSSL, MFC, C#, Win Socket, libcurl, Camunda BPM, nginx/Apache, OWASP, Keycloak, OIDC, RBAC, JWT, CORS, XSS, SQL-инъекции
+JavaScript, MySQL, Git, Python, SQL, wxWidgets, STL, Boost, CEF, C++14, MS Visual C++, GCC, CMake, PostgreSQL, Unit Testing, Node.js, ZeroMQ, Алгоритмы и структуры данных, C/C++, gtest, Docker, Docker Compose, WinAPI, Win Crypto API, OpenSSL, Encryption, Digital Signatures, MFC, C#, Java, Win Socket, libcurl, Camunda BPM, nginx/Apache, OWASP, Keycloak, OIDC, RBAC, JWT, CORS, XSS, SQL-инъекции
 
 ---
 
