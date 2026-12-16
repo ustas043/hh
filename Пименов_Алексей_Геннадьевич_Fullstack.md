@@ -42,7 +42,7 @@ Frontend/Fullstack-разработчик. 12+ лет в корпоративн�
 
 ### Актуальные: веб-разработка и данные
 
-- Frontend: JavaScript (ES6+), TypeScript (начальный уровень), React, Redux, MobX, ExtJS, HTML5, CSS3, SVG, d3.js, OpenLayers, MUI, JSON Forms, draw2d, Vite, Webpack, адаптивная и кроссбраузерная вёрстка; оптимизация legacy-интерфейсов, мемоизация, виртуализация списков, ленивая загрузка, профилирование в браузере.
+- Frontend: JavaScript (ES6+), TypeScript, React, Redux, MobX, ExtJS, HTML5, CSS3, SVG, d3.js, OpenLayers, MUI, JSON Forms, draw2d, Vite, Webpack, адаптивная и кроссбраузерная вёрстка; оптимизация legacy-интерфейсов, мемоизация, виртуализация списков, ленивая загрузка, профилирование в браузере.
 - Backend и данные: Python (служебные скрипты, Flask/FastAPI, REST API, SQLAlchemy, Alembic; практика в проектах), Node.js (около года, mock-сервер для автотестов), REST API, WebSocket, SQL, PostgreSQL, MySQL, MongoDB, Camunda BPM.
 - Тестирование: разработка unit-тестов на JavaScript (mocha, chai, expect), mock-сервер на Node.js для автотестов веб-приложений; практический опыт около 2 лет.
 - Инструменты: Git, Docker (Dockerfile, multi-stage, Docker Compose; практика на pet-проекте), CI/CD (Jenkins; GitLab CI/CD: pipelines, DAG, cache/artifacts, Registry, deploy с откатом; практика на pet-проекте), Nginx, Apache, Linux (Ubuntu, Alt Linux, RedOS), Jira, Confluence.
@@ -67,7 +67,7 @@ Frontend/Fullstack-разработчик. 12+ лет в корпоративн�
 
 **Руководитель подразделения разработки**
 
-Принял отдел из трёх команд (frontend, backend, математические исследования), около 15 человек, в период смены технического руководства.
+Принял подразделение из трёх команд (frontend, backend, математические исследования) численностью до 20 человек в период смены технического руководства.
 
 Задачи, которые стояли передо мной:
 
