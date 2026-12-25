@@ -1,0 +1,28 @@
+<html>
+
+<script>
+
+function throttle(fn, ms) {
+    let isThrottled = false;
+
+    return function (...args) {
+        
+        if (isThrottled) return;
+    
+        fn.apply(this, args);
+        isThrottled = true;
+
+        setTimeout(() => {
+            isThrottled = false;
+        }, limit);
+    };
+}
+
+let n = 0;
+const tick = throttle(() => console.log('tick', ++n), 200);
+const timer = setInterval(tick, 50);
+setTimeout(() => clearInterval(timer), 1000);
+
+
+</script>
+</html>

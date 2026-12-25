@@ -1,0 +1,31 @@
+<html>
+
+<script>
+
+
+function debounce(fn, ms) {
+    let timerId;
+    return function(...args) {
+        clearTimeout(timerId)
+
+        timerId = setTimeout(function () {
+            fn.apply(this, args);
+        }, ms);
+    };
+}
+
+const calls = [];
+const logName = (name) => calls.push(name);
+const debounced = debounce(logName, 300);
+
+debounced('Ann');
+setTimeout(() => debounced('Bob'), 100);
+setTimeout(() => debounced('Cat'), 150);
+setTimeout(() => debounced('Dan'), 500);
+setTimeout(function (){
+    let s = calls.toString();
+    console.log(s);
+}, 1000);
+
+</script>
+</html>
